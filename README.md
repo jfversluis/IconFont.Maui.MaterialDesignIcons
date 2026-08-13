@@ -44,8 +44,8 @@ builder.UseMaterialDesignIconsTwoTone();   // Two-Tone only
 ```xml
 xmlns:icons="clr-namespace:IconFont.Maui.MaterialDesignIcons;assembly=IconFont.Maui.MaterialDesignIcons"
 
-<Label Glyph="{x:Static icons:MaterialDesignIconsOutlined.Home}"
-       FontFamily="{x:Static icons:MaterialDesignIconsOutlined.FontFamily}"
+<Label Text="{x:Static icons:MaterialDesignIconsOutlinedRegular.Home}"
+       FontFamily="{x:Static icons:MaterialDesignIconsOutlinedRegular.FontFamily}"
        FontSize="32" />
 ```
 
@@ -55,8 +55,8 @@ using IconFont.Maui.MaterialDesignIcons;
 
 var label = new Label
 {
-    FontFamily = MaterialDesignIconsOutlined.FontFamily,
-    Text = MaterialDesignIconsOutlined.Home,
+    FontFamily = MaterialDesignIconsOutlinedRegular.FontFamily,
+    Text = MaterialDesignIconsOutlinedRegular.Home,
     FontSize = 32
 };
 ```
@@ -68,10 +68,10 @@ The source generator emits flat top-level classes for XAML `{x:Static}` compatib
 
 | Class | Example |
 |-------|---------|
-| `MaterialDesignIconsOutlined` | `MaterialDesignIconsOutlined.Home` |
-| `MaterialDesignIconsRound` | `MaterialDesignIconsRound.Home` |
-| `MaterialDesignIconsSharp` | `MaterialDesignIconsSharp.Home` |
-| `MaterialDesignIconsTwoTone` | `MaterialDesignIconsTwoTone.Home` |
+| `MaterialDesignIconsOutlinedRegular` | `MaterialDesignIconsOutlinedRegular.Home` |
+| `MaterialDesignIconsRoundRegular` | `MaterialDesignIconsRoundRegular.Home` |
+| `MaterialDesignIconsSharpRegular` | `MaterialDesignIconsSharpRegular.Home` |
+| `MaterialDesignIconsTwoToneRegular` | `MaterialDesignIconsTwoToneRegular.Home` |
 
 ## ❓ Why not Filled?
 
