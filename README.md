@@ -16,7 +16,7 @@ It registers the fonts across supported targets when you call `UseMaterialDesign
 ## ✨ Features
 - ⚙️ **One-line setup**: call `builder.UseMaterialDesignIcons()` to register all fonts, or per-font helpers like `UseMaterialDesignIconsOutlined()`, `UseMaterialDesignIconsRound()`, etc.
 - 🔤 **Strongly-typed glyphs** via flat classes: `MaterialDesignIconsOutlined.Home`, `MaterialDesignIconsRound.Search`, etc.
-- 📱 **Supported targets**: Android, iOS, Mac Catalyst, Windows
+- 📱 **Supported targets**: Android, iOS, Mac Catalyst, Windows, and `net10.0` (for unit test projects and other .NET MAUI backends)
 
 ## 📦 Install
 ```bash
